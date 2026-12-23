@@ -86,7 +86,7 @@ div#visContainer::before {
 
 }
 
-.reportTable td.rowCell:nth-child(5) {
+.reportTable td.rowCell:nth-child(6) {
   color: #b22222 !important; 
   font-weight: 700 !important;
 }
@@ -111,7 +111,7 @@ div#visContainer::before {
 }
 
 
-.reportTable td.rowCell:nth-child(5) {
+.reportTable td.rowCell:nth-child(6) {
   border-right: 1px solid #94a3b8 !important; 
   border-top-right-radius: 8px !important;
   border-bottom-right-radius: 8px !important;
@@ -130,7 +130,7 @@ div#visContainer::before {
 .reportTable tr:hover td.rowCell {
   background: #f8fafc !important; 
 }
-/*.reportTable tr:hover td.rowCell:nth-child(5) {
+/*.reportTable tr:hover td.rowCell:nth-child(6) {
   background: #dcfce7 !important; 
 }
 
@@ -138,7 +138,7 @@ div#visContainer::before {
   background: #fee2e2 !important; 
 }*/
 
-.reportTable tr:has(td.rowCell:nth-child(5):not(:empty)):hover td.rowCell {
+.reportTable tr:has(td.rowCell:nth-child(6):not(:empty)):hover td.rowCell {
   background: #f0fdf4 !important; 
 }
 
@@ -146,6 +146,6 @@ div#visContainer::before {
 .reportTable tr:has(td.rowCell:last-child:not(:empty)):hover td.rowCell {
   background: #fef2f2 !important; 
 }
-.reportTable tr:nth-child(n+4) {
+.reportTable tr:nth-child(n+6) {
   display: none !important;
 }
