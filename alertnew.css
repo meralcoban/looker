@@ -1,4 +1,4 @@
-/* Line | Robot | Port | Health | H0 | H20 | H40 | H60 | H80 */
+/* [Plant | Workshop |] Line | Robot | Port | Health | H0 | H20 | H40 | H60 | H80 */
 div#visContainer::before {
   content: "Ports Requiring Attention";
   display: block;
@@ -49,19 +49,20 @@ div#visContainer::before {
 
 .reportTable tr:hover td.rowCell { background: #f7f9f9 !important; }
 
-.reportTable td.rowCell:nth-child(2) {
+/* Cells to the left can be omitted on rows covered by rowspan. */
+.reportTable td.rowCell:nth-last-child(8) {
   color: #243238 !important;
   font-weight: 650 !important;
 }
 
-.reportTable th.headerCell:nth-child(4),
-.reportTable th.headerCell:nth-child(4) div,
-.reportTable th.headerCell:nth-child(4) span {
+.reportTable th.headerCell:nth-last-child(6),
+.reportTable th.headerCell:nth-last-child(6) div,
+.reportTable th.headerCell:nth-last-child(6) span {
   text-align: center !important;
   justify-content: center !important;
 }
 
-.reportTable td.rowCell:nth-child(4) {
+.reportTable td.rowCell:nth-last-child(6) {
   position: relative;
   isolation: isolate;
   text-align: center !important;
@@ -70,7 +71,7 @@ div#visContainer::before {
   width: 88px;
 }
 
-.reportTable td.rowCell:nth-child(4):not(:empty)::before {
+.reportTable td.rowCell:nth-last-child(6):not(:empty)::before {
   content: "";
   position: absolute;
   top: 50%;
@@ -84,20 +85,20 @@ div#visContainer::before {
   pointer-events: none;
 }
 
-.reportTable tr:has(> td.rowCell:nth-child(5):not(:empty)) {
+.reportTable tr:has(> td.rowCell:nth-last-child(5):not(:empty)) {
   --health-fill: #B22222;
   --health-ink: #ffffff;
 }
-.reportTable tr:has(> td.rowCell:nth-child(6):not(:empty)) { --health-fill: #E84F08; }
-.reportTable tr:has(> td.rowCell:nth-child(7):not(:empty)) { --health-fill: #E8710A; }
-.reportTable tr:has(> td.rowCell:nth-child(8):not(:empty)) { --health-fill: #FFA500; }
-.reportTable tr:has(> td.rowCell:nth-child(9):not(:empty)) { --health-fill: #FFD16A; }
+.reportTable tr:has(> td.rowCell:nth-last-child(4):not(:empty)) { --health-fill: #E84F08; }
+.reportTable tr:has(> td.rowCell:nth-last-child(3):not(:empty)) { --health-fill: #E8710A; }
+.reportTable tr:has(> td.rowCell:nth-last-child(2):not(:empty)) { --health-fill: #FFA500; }
+.reportTable tr:has(> td.rowCell:last-child:not(:empty)) { --health-fill: #FFD16A; }
 
 /* If the renderer fills multiple helpers with placeholders, stay neutral. */
-.reportTable tr:has(> td.rowCell:nth-child(n+5):nth-child(-n+9):not(:empty) ~ td.rowCell:nth-child(n+5):nth-child(-n+9):not(:empty)) {
+.reportTable tr:has(> td.rowCell:nth-last-child(-n+5):not(:empty) ~ td.rowCell:nth-last-child(-n+5):not(:empty)) {
   --health-fill: #e8edf0;
   --health-ink: #243238;
 }
 
-.reportTable th.headerCell:nth-child(n+5),
-.reportTable td.rowCell:nth-child(n+5) { display: none !important; }
+.reportTable th.headerCell:nth-last-child(-n+5),
+.reportTable td.rowCell:nth-last-child(-n+5) { display: none !important; }
